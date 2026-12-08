@@ -1,0 +1,51 @@
+{
+  "name": "gymsheet",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build --webpack",
+    "start": "next start --hostname 0.0.0.0",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:e2e": "node --env-file=.env.local node_modules/@playwright/test/cli.js test",
+    "db:start": "supabase start",
+    "db:stop": "supabase stop",
+    "db:reset": "supabase db reset",
+    "demo:seed": "node --env-file=.env.local scripts/seed.mjs",
+    "test:integration": "node --env-file=.env.local scripts/integration.mjs",
+    "format": "prettier --write src scripts tests *.ts *.mjs *.json",
+    "setup:local": "node scripts/setup-local.mjs"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.2.7",
+    "@fontsource/inter": "^5.2.8",
+    "@supabase/ssr": "^0.7.0",
+    "@supabase/supabase-js": "^2.86.0",
+    "lucide-react": "^0.468.0",
+    "next": "^16.0.10",
+    "nodemailer": "^10.6.4",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@playwright/test": "^1.57.0",
+    "@tailwindcss/postcss": "^4.1.17",
+    "@types/node": "^22.10.0",
+    "@types/nodemailer": "^7.0.4",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "^16.0.10",
+    "prettier": "^3.10.2",
+    "supabase": "^2.65.0",
+    "tailwindcss": "^4.1.17",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}
